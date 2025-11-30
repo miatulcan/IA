@@ -1,0 +1,4 @@
+Game 3 results:
+  Player 1 (MCTS-P1): 2 wins
+  Player 2 (MCTS-P2): 1 wins
+
